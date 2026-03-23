@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hermes Abrego | Revista de Derecho</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lora:ital,wght@0,400;0,700;1,400&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #121f2d; /* Azul Medianoche Profesional */
+            --accent: #b8914c;  /* Dorado Mate */
+            --bg: #f9f9f9;
+            --white: #ffffff;
+            --text: #2d2d2d;
+        }
+ 
+        body { font-family: 'Lora', serif; margin: 0; background-color: var(--bg); color: var(--text); line-height: 1.6; }
+        
+        /* Encabezado Principal */
+        header {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 3rem 1rem;
+            text-align: center;
+            border-bottom: 6px solid var(--accent);
+        }
+ 
+        header h1 { font-family: 'Playfair Display', serif; font-size: 3rem; margin: 0; letter-spacing: 2px; }
+        header p { font-family: 'Roboto', sans-serif; font-weight: 300; text-transform: uppercase; letter-spacing: 3px; margin-top: 10px; color: var(--accent); }
+ 
+        /* Navegación */
+        nav {
+            background: var(--white);
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            z-index: 1000;
+            flex-wrap: wrap;
+        }
+ 
+        nav a {
+            text-decoration: none;
+            color: var(--primary);
+            font-family: 'Roboto', sans-serif;
+            font-weight: 700;
+            font-size: 0.85rem;
+            transition: 0.3s;
+            padding: 5px 10px;
+        }
+ 
+        nav a:hover { color: var(--accent); border-bottom: 2px solid var(--accent); }
+ 
+        /* Contenedor de la Revista */
+        .magazine-container {
+            max-width: 1200px;
+            margin: 3rem auto;
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            gap: 3rem;
+            padding: 0 20px;
+        }
+ 
+        /* Sección de Artículos/Definiciones */
+        .main-content h2 {
+            font-family: 'Playfair Display', serif;
+            border-bottom: 2px solid var(--primary);
+            display: inline-block;
+            margin-bottom: 2rem;
+        }
+ 
+        .legal-entry {
+            background: var(--white);
+            padding: 2.5rem;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-radius: 2px;
+        }
+ 
+        .category-tag {
+            font-family: 'Roboto', sans-serif;
+            background: var(--accent);
+            color: var(--white);
+            padding: 4px 12px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+ 
+        .legal-entry h3 { font-family: 'Playfair Display', serif; font-size: 1.8rem; margin: 1rem 0; color: var(--primary); }
+        .legal-entry p { font-size: 1.1rem; color: #444; }
+ 
+        /* Sidebar del Autor */
+        .sidebar { background: var(--white); padding: 2rem; border-top: 4px solid var(--primary); height: fit-content; }
+        .sidebar h4 { font-family: 'Playfair Display', serif; margin-top: 0; }
+        .sidebar p { font-size: 0.9rem; font-family: 'Roboto', sans-serif; }
+ 
+        .admin-box {
+            margin-top: 2rem;
+            padding: 1.5rem;
+            background: #f1f1f1;
+            border: 1px dashed #ccc;
+        }
+ 
+        footer { background: var(--primary); color: var(--white); text-align: center; padding: 2rem; margin-top: 4rem; }
+ 
+        @media (max-width: 850px) { .magazine-container { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+ 
+<header>
+    <h1>HERMES ABREGO</h1>
+    <p>Revista Jurídica Digital</p>
+</header>
+ 
+<nav>
+    <a href="#laboral">DERECHO LABORAL</a>
+    <a href="#comercial">DERECHO COMERCIAL</a>
+    <a href="#penal">DERECHO PENAL</a>
+    <a href="#administrativo">DERECHO ADMINISTRATIVO</a>
+    <a href="#civil">DERECHO CIVIL</a>
+</nav>
+ 
+<div class="magazine-container">
+    
+    <main class="main-content">
+        <h2>Recientes: Conceptos Jurídicos</h2>
+ 
+        <article class="legal-entry" id="comercial">
+            <span class="category-tag">Derecho Comercial</span>
+            <h3>El Contrato de Sociedad</h3>
+            <p>Es el convenio por el cual dos o más personas ponen en común bienes, industria o alguna de estas cosas, para obtener lucro y repartirse las utilidades. En la legislación mercantil, este concepto evoluciona hacia la creación de una persona jurídica distinta a los socios.</p>
+        </article>
+ 
+        <article class="legal-entry" id="laboral">
+            <span class="category-tag">Derecho Laboral</span>
+            <h3>Principio de Irrenunciabilidad</h3>
+            <p>Es una de las bases fundamentales del Derecho del Trabajo que prohíbe que el trabajador se prive voluntariamente de las garantías y derechos que la ley laboral le otorga. Cualquier pacto en contra se considera nulo.</p>
+        </article>
+ 
+        <article class="legal-entry" id="penal">
+            <span class="category-tag">Derecho Penal</span>
+            <h3>El Principio de Legalidad</h3>
+            <p>Resumido en la máxima <em>"Nullum crimen, nulla poena sine lege"</em>, establece que nadie puede ser sancionado por un acto que no esté previamente calificado como delito por una ley escrita y anterior a su comisión.</p>
+        </article>
+ 
+    </main>
+ 
+    <aside>
+        <div class="sidebar">
+            <h4>Sobre el Autor</h4>
+            <p><strong>Hermes Abrego</strong><br>Investigador jurídico enfocado en la difusión académica de las ciencias políticas y el derecho.</p>
+            <hr>
+            <div class="admin-box">
+                <p><strong>Panel de Control</strong></p>
+                <p><small>Solo Hermes tiene acceso a la edición de este archivo para añadir nuevos conceptos.</small></p>
+            </div>
+        </div>
+    </aside>
+ 
+</div>
+ 
+<footer>
+    <p>&copy; 2026 Hermes Abrego | Facultad de Derecho y Ciencias Políticas</p>
+</footer>
+ 
+</body>
+</html>
